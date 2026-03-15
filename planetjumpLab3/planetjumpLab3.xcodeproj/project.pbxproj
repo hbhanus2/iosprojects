@@ -1,0 +1,557 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		7189B9102D5C4A7F004434E6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7189B8F52D5C4A7A004434E6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7189B8FC2D5C4A7A004434E6;
+			remoteInfo = planetjumpLab3;
+		};
+		7189B91A2D5C4A7F004434E6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7189B8F52D5C4A7A004434E6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7189B8FC2D5C4A7A004434E6;
+			remoteInfo = planetjumpLab3;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		7189B8FD2D5C4A7A004434E6 /* planetjumpLab3.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = planetjumpLab3.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7189B90F2D5C4A7F004434E6 /* planetjumpLab3Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = planetjumpLab3Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7189B9192D5C4A7F004434E6 /* planetjumpLab3UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = planetjumpLab3UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		7189B8FF2D5C4A7A004434E6 /* planetjumpLab3 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = planetjumpLab3;
+			sourceTree = "<group>";
+		};
+		7189B9122D5C4A7F004434E6 /* planetjumpLab3Tests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = planetjumpLab3Tests;
+			sourceTree = "<group>";
+		};
+		7189B91C2D5C4A7F004434E6 /* planetjumpLab3UITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = planetjumpLab3UITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7189B8FA2D5C4A7A004434E6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7189B90C2D5C4A7F004434E6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7189B9162D5C4A7F004434E6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		7189B8F42D5C4A7A004434E6 = {
+			isa = PBXGroup;
+			children = (
+				7189B8FF2D5C4A7A004434E6 /* planetjumpLab3 */,
+				7189B9122D5C4A7F004434E6 /* planetjumpLab3Tests */,
+				7189B91C2D5C4A7F004434E6 /* planetjumpLab3UITests */,
+				7189B8FE2D5C4A7A004434E6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7189B8FE2D5C4A7A004434E6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7189B8FD2D5C4A7A004434E6 /* planetjumpLab3.app */,
+				7189B90F2D5C4A7F004434E6 /* planetjumpLab3Tests.xctest */,
+				7189B9192D5C4A7F004434E6 /* planetjumpLab3UITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7189B8FC2D5C4A7A004434E6 /* planetjumpLab3 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7189B9232D5C4A7F004434E6 /* Build configuration list for PBXNativeTarget "planetjumpLab3" */;
+			buildPhases = (
+				7189B8F92D5C4A7A004434E6 /* Sources */,
+				7189B8FA2D5C4A7A004434E6 /* Frameworks */,
+				7189B8FB2D5C4A7A004434E6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				7189B8FF2D5C4A7A004434E6 /* planetjumpLab3 */,
+			);
+			name = planetjumpLab3;
+			packageProductDependencies = (
+			);
+			productName = planetjumpLab3;
+			productReference = 7189B8FD2D5C4A7A004434E6 /* planetjumpLab3.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7189B90E2D5C4A7F004434E6 /* planetjumpLab3Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7189B9262D5C4A7F004434E6 /* Build configuration list for PBXNativeTarget "planetjumpLab3Tests" */;
+			buildPhases = (
+				7189B90B2D5C4A7F004434E6 /* Sources */,
+				7189B90C2D5C4A7F004434E6 /* Frameworks */,
+				7189B90D2D5C4A7F004434E6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7189B9112D5C4A7F004434E6 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7189B9122D5C4A7F004434E6 /* planetjumpLab3Tests */,
+			);
+			name = planetjumpLab3Tests;
+			packageProductDependencies = (
+			);
+			productName = planetjumpLab3Tests;
+			productReference = 7189B90F2D5C4A7F004434E6 /* planetjumpLab3Tests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		7189B9182D5C4A7F004434E6 /* planetjumpLab3UITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7189B9292D5C4A7F004434E6 /* Build configuration list for PBXNativeTarget "planetjumpLab3UITests" */;
+			buildPhases = (
+				7189B9152D5C4A7F004434E6 /* Sources */,
+				7189B9162D5C4A7F004434E6 /* Frameworks */,
+				7189B9172D5C4A7F004434E6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7189B91B2D5C4A7F004434E6 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7189B91C2D5C4A7F004434E6 /* planetjumpLab3UITests */,
+			);
+			name = planetjumpLab3UITests;
+			packageProductDependencies = (
+			);
+			productName = planetjumpLab3UITests;
+			productReference = 7189B9192D5C4A7F004434E6 /* planetjumpLab3UITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7189B8F52D5C4A7A004434E6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1610;
+				LastUpgradeCheck = 1610;
+				TargetAttributes = {
+					7189B8FC2D5C4A7A004434E6 = {
+						CreatedOnToolsVersion = 16.1;
+					};
+					7189B90E2D5C4A7F004434E6 = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 7189B8FC2D5C4A7A004434E6;
+					};
+					7189B9182D5C4A7F004434E6 = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 7189B8FC2D5C4A7A004434E6;
+					};
+				};
+			};
+			buildConfigurationList = 7189B8F82D5C4A7A004434E6 /* Build configuration list for PBXProject "planetjumpLab3" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 7189B8F42D5C4A7A004434E6;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7189B8FE2D5C4A7A004434E6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7189B8FC2D5C4A7A004434E6 /* planetjumpLab3 */,
+				7189B90E2D5C4A7F004434E6 /* planetjumpLab3Tests */,
+				7189B9182D5C4A7F004434E6 /* planetjumpLab3UITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7189B8FB2D5C4A7A004434E6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7189B90D2D5C4A7F004434E6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7189B9172D5C4A7F004434E6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7189B8F92D5C4A7A004434E6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7189B90B2D5C4A7F004434E6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7189B9152D5C4A7F004434E6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7189B9112D5C4A7F004434E6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7189B8FC2D5C4A7A004434E6 /* planetjumpLab3 */;
+			targetProxy = 7189B9102D5C4A7F004434E6 /* PBXContainerItemProxy */;
+		};
+		7189B91B2D5C4A7F004434E6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7189B8FC2D5C4A7A004434E6 /* planetjumpLab3 */;
+			targetProxy = 7189B91A2D5C4A7F004434E6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		7189B9212D5C4A7F004434E6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		7189B9222D5C4A7F004434E6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7189B9242D5C4A7F004434E6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"planetjumpLab3/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.planetjumpLab3;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7189B9252D5C4A7F004434E6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"planetjumpLab3/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.planetjumpLab3;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		7189B9272D5C4A7F004434E6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.planetjumpLab3Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/planetjumpLab3.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/planetjumpLab3";
+			};
+			name = Debug;
+		};
+		7189B9282D5C4A7F004434E6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.planetjumpLab3Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/planetjumpLab3.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/planetjumpLab3";
+			};
+			name = Release;
+		};
+		7189B92A2D5C4A7F004434E6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.planetjumpLab3UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = planetjumpLab3;
+			};
+			name = Debug;
+		};
+		7189B92B2D5C4A7F004434E6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.planetjumpLab3UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = planetjumpLab3;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7189B8F82D5C4A7A004434E6 /* Build configuration list for PBXProject "planetjumpLab3" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7189B9212D5C4A7F004434E6 /* Debug */,
+				7189B9222D5C4A7F004434E6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7189B9232D5C4A7F004434E6 /* Build configuration list for PBXNativeTarget "planetjumpLab3" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7189B9242D5C4A7F004434E6 /* Debug */,
+				7189B9252D5C4A7F004434E6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7189B9262D5C4A7F004434E6 /* Build configuration list for PBXNativeTarget "planetjumpLab3Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7189B9272D5C4A7F004434E6 /* Debug */,
+				7189B9282D5C4A7F004434E6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7189B9292D5C4A7F004434E6 /* Build configuration list for PBXNativeTarget "planetjumpLab3UITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7189B92A2D5C4A7F004434E6 /* Debug */,
+				7189B92B2D5C4A7F004434E6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7189B8F52D5C4A7A004434E6 /* Project object */;
+}
